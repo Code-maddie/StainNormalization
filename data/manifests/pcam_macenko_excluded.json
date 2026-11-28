@@ -1,0 +1,96 @@
+{
+    "dataset": "PatchCamelyon (PCam)",
+    "decision": "Exclude the 12 Macenko preprocessing failures from all three conditions to create a common matched cohort.",
+    "reason": "Macenko preprocessing failed for these images. The same image IDs are excluded from Raw, Reinhard, and Macenko comparisons.",
+    "source_generation_log": "pcam_generation_log.csv",
+    "original_cohort_size": 6000,
+    "common_cohort_size": 5988,
+    "excluded_count": 12,
+    "failure_condition": "macenko",
+    "exclusions": [
+        {
+            "image_id": "pcam_train_15925",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_26601",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_48926",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_105599",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_159790",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_188870",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_train_193734",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "0-dimensional array given. Array must be at least two-dimensional"
+        },
+        {
+            "image_id": "pcam_train_239835",
+            "split": "train",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_valid_25027",
+            "split": "validation",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_test_4762",
+            "split": "test",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_test_5959",
+            "split": "test",
+            "label": 0,
+            "status": "error",
+            "error": "Eigenvalues did not converge"
+        },
+        {
+            "image_id": "pcam_test_16963",
+            "split": "test",
+            "label": 0,
+            "status": "error",
+            "error": "0-dimensional array given. Array must be at least two-dimensional"
+        }
+    ]
+}
